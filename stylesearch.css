@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    background-color: #f4f4f9;
+    background-image: url("search.jpeg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  
+  header h1{
+    margin-top: 5px;
+    text-align: center;
+    margin-right: 50px;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    display: flex;
+    flex-direction: row;
+    color:rgb(185, 16, 16);
+    margin-top: 10px;
+  }
+  
+  input, select, button {
+    padding: 8px 48px 8px 48px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 20px;
+  }
+  
+  button {
+    background-color: #5cb85c;
+    color: white;
+    cursor: pointer;
+    border: none;
+    
+  }
+  
+  button:hover {
+    background-color: #4cae4c;
+  }
+  
+  #supplierList {
+    margin-top: 30px;
+  }
+  
+  ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  li {
+    background-color: #f8f9fa;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #e1e1e1;
+    border-radius: 4px;
+  }
+  
+  

@@ -1,0 +1,40 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f4f9;
+    height: 100vh;
+    background-image: url("blood1.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  table {
+    margin:0;
+    border-collapse: collapse;
+  border: 2px solid black;
+  }
+  
+  th,td{
+    padding:3px;
+    text-align: center;
+    border: 1px solid black;
+  }
+  
+ 
+ 
+  
+  
+  
+  
+  
+  
+  
